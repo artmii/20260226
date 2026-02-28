@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>前後端簡單示範</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: -apple-system, "Microsoft JhengHei", sans-serif;
+      background: #f5f5f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 720px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+    button {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: none;
+      background: #4f46e5;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover { background: #4338ca; }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0 12px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+      font-family: inherit;
+    }
+    #timeResult, #contactResult {
+      margin-top: 8px;
+      color: #374151;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>前端 ＋ 後端 簡單網站</h1>
+    <p>前端用 HTML / JS，後端用 Node.js + Express</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. 從後端取得現在時間（GET /api/time）</h2>
+      <button id="btnGetTime">向後端拿資料</button>
+      <div id="timeResult"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. 傳表單給後端（POST /api/contact）</h2>
+      <label>名字</label>
+      <input id="nameInput" placeholder="請輸入名字" />
+
+      <label>訊息</label>
+      <textarea id="messageInput" rows="3" placeholder="想說什麼都可以"></textarea>
+
+      <button id="btnSend">送出到後端</button>
+      <div id="contactResult"></div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
+
